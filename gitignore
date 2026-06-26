@@ -1,0 +1,35 @@
+# --- Output & personal data (do NOT publish) ---
+CONFING.txt
+CONFING_plain.txt
+tester_cache.json
+update_report_*.txt
+top_configs_*.txt
+run.log
+
+# --- xray binary & its data (separate project, don't redistribute) ---
+xray
+xray.exe
+*.dat
+geoip.dat
+geosite.dat
+wintun.dll
+*.vbs
+*.ps1
+
+# --- PyInstaller build artifacts ---
+build/
+dist/
+*.spec
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
